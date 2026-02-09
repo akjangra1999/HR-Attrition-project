@@ -1,86 +1,139 @@
-# HR-Attrition-project
-A detailed analysis of Attriton by using exel 
-📊 HR Attrition Analysis Project Summary
-✅ Project Objective
-To analyze employee attrition patterns and identify key factors contributing to employee turnover. The goal is to provide
-actionable insights that HR can use to improve employee retention, optimize hiring strategies, and enhance workplace satisfaction.
+# HR Analytics Dashboard 📊
 
-📦 Dataset Description
-Source: Internal HR employee database
+## 📌 Project Overview
 
-Rows: ~1,000+ records
+This project is an **end-to-end HR Analytics portfolio project** designed to help HR teams and business stakeholders monitor workforce health, employee attrition, and demographic trends. The project demonstrates how **SQL, Excel, and Power BI** can be used together to transform raw HR data into meaningful insights and interactive dashboards.
 
-Columns: 46 features including:
+The focus of this project is to design **clear KPIs and visualizations** that address common HR challenges such as attrition analysis, workforce demographics, and employee engagement.
 
-Employee demographics (age, gender, education)
+---
 
-Employment data (department, job role, tenure)
+## 🎯 Business Problem
 
-Performance metrics (job satisfaction, environment satisfaction)
+The HR department lacked:
 
-Behavior (business travel, overtime)
+* Clear visibility into total employee count
+* A standardized way to track attrition
+* Reliable attrition rate metrics
+* Insights into active vs inactive employees
+* Demographic analysis (age, gender, education)
+* Visual insights into job satisfaction
 
-Compensation (monthly income, stock options)
+This project aims to solve these problems by building structured KPIs and dashboards.
 
-Managerial relationships and promotions
+---
 
-❓ Key Business Questions
-What is the overall attrition rate in the company?
+## 📈 KPIs Designed
 
-Which departments and job roles show the highest attrition?
+The following key performance indicators (KPIs) were created:
 
-Is attrition higher in specific age groups or genders?
+1. **Employee Count** – Total number of employees in the organization
+2. **Attrition Count** – Number of employees who left the organization
+3. **Attrition Rate (%)** – Percentage of employees leaving over a period
+4. **Active Employees** – Currently working employees
+5. **Average Age** – Mean age of employees for workforce planning
 
-How does tenure or time with current manager affect attrition?
+---
 
-What is the impact of business travel and overtime on attrition?
+## 📊 Dashboard & Chart Requirements
 
-Are employees with poor work-life balance more likely to leave?
+### 1. Attrition by Gender
 
-How do compensation, promotions, and stock options influence retention?
+* Analyzes attrition patterns across genders
+* Helps identify gender-based retention gaps
 
-Is job satisfaction or environment satisfaction linked to employee turnover?
+### 2. Department-wise Attrition
 
-🧠 Skills Used
-Excel:
+* Displays attrition across departments
+* Highlights departments with high turnover
 
-Data cleaning
+### 3. Employees by Age Group
 
-Pivot tables
+* Distribution of employees across age bands
+* Supports demographic and succession planning
 
-Conditional formatting
+### 4. Job Satisfaction Ratings
 
-Dashboard design
+* Visualizes employee satisfaction levels
+* Helps assess engagement and morale
 
-Data Analysis:
+### 5. Education Field-wise Attrition
 
-Descriptive statistics
+* Attrition analysis based on education background
+* Identifies education fields with higher turnover
 
-Attrition segmentation by factors
+### 6. Attrition Rate by Gender & Age Group
 
-Filtering and grouping data
+* Combined analysis of gender and age-based attrition
+* Enables targeted retention strategies
 
-Visualization:
+---
 
-Charts (bar, pie, line)
+## 🛠 Tools & Technologies Used
 
-Heatmaps and KPIs for quick insights
+* **SQL**
 
-Domain Knowledge:
+  * Data extraction, filtering, aggregations, KPI calculations
 
-HR metrics: attrition, tenure buckets, satisfaction scores
+* **Excel**
 
-📤 Deliverables
-✅ Cleaned HR dataset for analysis
+  * Initial data cleaning and validation
+  * Exploratory analysis
 
-📊 Excel Dashboard with:
+* **Power BI**
 
-Attrition trends by department, age, gender, tenure
+  * Data modeling
+  * DAX measures for KPIs
+  * Interactive dashboards and visuals
 
-Key KPIs (Attrition %, Avg Tenure, Satisfaction Scores)
+---
 
-Visual breakdowns (charts, filters)
+## 📂 Project Workflow
 
-📌 Insights summary answering the key business questions
+1. **Data Collection** – HR dataset sourced for analysis
+2. **Data Cleaning** – Handled missing values and formatting using Excel & SQL
+3. **Data Transformation** – Created calculated columns and measures
+4. **KPI Development** – Defined HR metrics aligned with business needs
+5. **Dashboard Creation** – Built interactive visuals in Power BI
+6. **Insights & Analysis** – Interpreted trends and patterns
 
-📁 Final presentation/report (optional: PDF or PowerPoint)
+---
+
+## 🔍 Key Insights
+
+* Certain departments show consistently higher attrition
+* Attrition varies significantly across age groups
+* Education background impacts employee retention
+* Job satisfaction levels correlate with attrition trends
+
+---
+
+## 🚀 Outcomes
+
+* Improved HR visibility and decision-making
+* Centralized HR metrics in a single dashboard
+* Actionable insights for retention and workforce planning
+
+---
+
+## 📎 How to Use This Project
+
+1. Open the Power BI (.pbix) file
+2. Review KPI cards for high-level metrics
+3. Use slicers to filter by department, gender, age group, and education
+4. Explore visual insights for deeper analysis
+
+---
+
+## 👤 Author
+
+**Akshay Kumar**
+Aspiring Data Analyst | SQL | Excel | Power BI
+
+---
+
+## ⭐ Notes
+
+This project is created for **learning and portfolio purposes** and reflects real-world HR analytics use cases.
+
+Feel free to fork, explore, and suggest improvements!
